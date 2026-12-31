@@ -4,7 +4,7 @@
 
 ## 内容
 
-6 个集合、137 个 skill：
+7 个集合、145 个 skill：
 
 - **Emil Kowalski**（17）— UI 动效与设计工程，工具箱型，阶段泳道：选型 → 构建 → 审查修复 → 沉淀
 - **pstack**（60）— poteto 的工程技能集，中枢型画布：poteto-mode + 22 个 playbook + 24 条 principle 原则
@@ -12,6 +12,7 @@
 - **我的 Skill**（7）— 自编与收藏
 - **去 AI 味设计**（8）— 反 AI 味设计技能合集
 - **brainmaxxing**（6）— poteto 的极简持久记忆：markdown vault + 学习循环（reflect/ruminate/meditate）
+- **dev-skills**（8）— 从需求到可合并 PR 的生产级流程：规格哈希冻结 + 跨模型家族独立验证
 
 每个集合有中文讲解（解决什么问题 / 使用方法 / 技巧），每个 skill 有中文名、一句话描述、功能与场景标签、什么时候用、技巧要点、安装命令和原文链接；英文全文收录，中文全文翻译逐步补齐。
 
